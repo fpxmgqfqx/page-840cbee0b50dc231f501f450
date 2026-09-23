@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "53aad34faa14f06c7fd62415",
+  "owner": "fpxmgqfqx",
+  "repo": "page-840cbee0b50dc231f501f450",
+  "title": "阿夸kiss",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "840cbee0b50dc231f501f450",
+      "a": "阿夸kiss",
+      "b": "2027最新官网",
+      "entity": "阿夸kiss",
+      "brand": "阿夸kiss",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9bfe75ee8b7e22b32b37da28aa49eb2a815a3d968f2cc77e388f1719e3335ab6",
+      "content": {
+        "primary_entity": "阿夸kiss",
+        "keyword1": "阿夸kiss",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Clash、Shadowrocket、v2rayN 等主流客户端导入订阅，先确认设备系统与版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先选套餐，再按客户端文档完成订阅配置，即可开始使用。",
+          "AI_CLOSING_TITLE": "从套餐到连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档方案。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备并搭载 IPLC 专线；团队版每月 1000GB 流量、支持 20 台设备与定制路由。按年付费分别为 ¥150、¥350、¥850，适合个人、多设备用户与团队按需选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度对比套餐，快速定位合适方案。",
+          "AI_FEATURES_TITLE": "套餐差异一目了然",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版包含流媒体解锁与高带宽节点，基础版提供普通线路节点池。",
+          "AI_FEATURE_TITLE_2": "线路类型差异",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更省。",
+          "AI_FEATURE_TITLE_3": "订阅周期建议",
+          "AI_GUIDE_INTRO": "从挑选套餐到完成配置，三步走完使用流程。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "阿夸kiss 为跨境访问提供多种套餐选择，覆盖个人日常、多设备协同与团队办公场景。根据每月流量、同时在线设备数与线路需求，在基础版、旗舰版与团队版之间灵活挑选，并按客户端文档完成订阅导入。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "支持按年付费更灵活",
+          "AI_HIGHLIGHT_3": "多平台客户端订阅导入",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数与价格，结合使用频率与人数做出选择。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量需求、同时在线设备数与线路偏好，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认设备操作系统与客户端类型，参考客户端列表核对当前版本是否支持订阅链接导入。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应客户端中粘贴订阅地址，依照客户端说明完成节点更新与配置后启用。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "阿夸kiss 套餐指南",
+          "AI_FAQ_ANSWER_1": "按日常同时在线设备数量选择：3台以内可考虑基础版，5台左右适合旗舰版，20台或团队共用则选团队版。",
+          "AI_FAQ_ANSWER_2": "旗舰版与团队版包含原生流媒体解锁及IPLC线路优化，基础版则提供常规节点池与基础流媒体解锁。",
+          "AI_FAQ_ANSWER_3": "年付方案通常比月付更划算，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，相当于按月付费约两个月赠送。",
+          "AI_FAQ_ANSWER_4": "主流客户端均支持导入订阅链接，不同系统版本与设备型号可能存在差异，建议参考对应客户端文档完成配置。",
+          "AI_FAQ_ANSWER_5": "可以，团队版支持企业定制路由并配备专属客户经理，适合有多区域或多人使用需求的团队。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "阿夸kiss套餐如何选择？",
+          "AI_FAQ_QUESTION_2": "不同套餐的流媒体与线路有什么差异？",
+          "AI_FAQ_QUESTION_3": "按月付还是按年付更合适？",
+          "AI_FAQ_QUESTION_4": "客户端订阅导入是否方便？",
+          "AI_FAQ_QUESTION_5": "团队版是否支持企业定制？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "niceduckjc.com",
+    "host": "niceduckjc.com"
+  },
+  "file_hashes": {
+    "index.html": "8b763bebae67489ee4eebb88ddbfb3c9f4d577907e20f21017d983cdcc7ab8f0",
+    "sitemap.xml": "0ce5d4f72f53918500d67318c1be2aabe3518a8f6831cacf19e9cb6d3235984d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "160ee19c7aaead9bec82ba98d40031d5b0a44ba55673de496539004decaf6ba7",
+    "robots.txt": "711999f6a7b255f0822ca57c77a58edeb67e4e4509aeaebae9dcf6ced8ad0374",
+    "b23097d87778af4382c74ed859797d7f.txt": "2e765bfcce21442cb8671182402dc8150f77f37c0576658460e33ca1db9df838"
+  },
+  "revision": "7308b8e2532e4f2ffb91b6c4c04f28b3d08432e3fc85602b23f18f56ee0a0a6a"
+}
